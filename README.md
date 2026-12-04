@@ -30,7 +30,7 @@ In the [Rakhys app](https://play.google.com/store/apps/details?id=com.nexumind.a
 
 ### Take travel agencies from passport to visa · Founder
 
-[Wasl](https://wasl-ai.com/) lets Yemeni Umrah and travel agencies stop typing passports by hand. It reads the scans with AI, lets staff review and approve each group, enrolls pilgrims in Saudi Arabia's Nusuk system, and delivers their visas, all in one place. I designed and built all of it.
+[Wasl](https://wasl-ai.com/) helps Yemeni Umrah and travel agencies run better. Staff stop typing passports and spend their time checking groups and serving travelers. The work from passport scan to Nusuk enrollment and visa moves faster, and most of it runs on its own. Managers see every office, staff member, and group in one place. I designed and built all of it.
 
 ## How I work
 
