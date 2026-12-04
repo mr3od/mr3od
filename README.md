@@ -36,6 +36,8 @@ The [Rakhys app](https://play.google.com/store/apps/details?id=com.nexumind.arkh
 
 Backend and full-stack developer at Horizontal and Artech Software Solutions (2022 to 2024). Co-author of a [paper on masked-face recognition](https://doi.org/10.1007/978-3-031-36670-3_3) (Springer, 2023). B.Sc. in Computer Science.
 
+On the side: [sakina-quran](https://github.com/mr3od/sakina-quran), a Quran reader app, [laravel-textbee-channel](https://github.com/mr3od/laravel-textbee-channel), and small fixes in [react-native-zoom-toolkit](https://github.com/Glazzes/react-native-zoom-toolkit/pull/98) and [agent-device](https://github.com/callstack/agent-device/pull/14).
+
 ## Tools I use most
 
 Python · TypeScript · PHP and Laravel · React and React Native · PostgreSQL and MySQL · LLMs · AWS
