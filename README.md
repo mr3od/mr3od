@@ -32,6 +32,10 @@ In the [Rakhys app](https://play.google.com/store/apps/details?id=com.nexumind.a
 
 [Wasl](https://wasl-ai.com/) lets Yemeni Umrah and travel agencies stop typing passports by hand. It reads the scans with AI, lets staff review and approve each group, enrolls pilgrims in Saudi Arabia's Nusuk system, and delivers their visas, all in one place. I designed and built all of it.
 
+## How I work
+
+I measure a system before I change it and put the numbers in the pull request, so the team trusts each change and pays only for what it needs. I fix problems where they start and delete the old path, so the next person maintains one way, not two. I work with AI coding agents every day: each gets a clear goal and its own workspace, and a fresh reviewer checks the result. When an agent repeats a mistake, I fix the tool, not just the prompt.
+
 ## Before that
 
 Backend and full-stack developer at Horizontal and Artech Software Solutions (2022 to 2024). Co-author of a [paper on masked-face recognition](https://doi.org/10.1007/978-3-031-36670-3_3) (Springer, 2023). B.Sc. in Computer Science.
