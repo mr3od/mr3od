@@ -1,6 +1,6 @@
 # Abdulrahman Al-Fakaih
 
-**Software engineer. I build AI products that turn messy real-world data into clean information people can use, in Arabic and English.**
+**Software engineer. I build AI products that turn messy real-world data into clean information people can use.**
 
 Based in Sana'a, Yemen. I work at Nexumind, a Saudi company, and I'm the founder of Wasl.
 
