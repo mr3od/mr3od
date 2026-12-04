@@ -1,38 +1,39 @@
 # Abdulrahman Al-Fakaih
 
-Software engineer in Sana'a, Yemen. I build data systems and AI products that turn messy real-world data, such as store listings and passports, into clean, structured information, in Arabic and English.
+**Software engineer. I build AI products that turn messy real-world data into clean information people can use, in Arabic and English.**
 
-## What I work on
+I'm based in Sana'a, Yemen, and work at Nexumind, a Saudi company. I take products from idea to paying customers: data pipelines, AI extraction, web and mobile apps, and billing.
 
-**Rakhys at Nexumind** · Dec 2024 to present
+[abdulrahman1ye@gmail.com](mailto:abdulrahman1ye@gmail.com) · [mr3od.dev](https://mr3od.dev)
 
-[Rakhys](https://rakhys.com/en) helps shoppers in Saudi Arabia compare prices across online stores. I've worked across the whole product:
+## What I've built
 
-- **The data platform:** collecting listings from Saudi retailers, recognizing the same product across stores, using AI to extract each product's specifications, and the tools the team uses to review and publish the catalog.
-- **[The Rakhys app](https://play.google.com/store/apps/details?id=com.nexumind.arkhass)** for iOS and Android, with 100K+ downloads and a 4.5 rating on the Saudi App Store: a home screen the team updates without app releases, Arabic search, and side-by-side product comparison.
-- **[Rakhys Intelligence](https://intelligence.rakhys.com/en)**, a paid market-intelligence product for Saudi electronics retailers. It shows them how their prices, product range, and shopper demand compare with competitors, every day. I built the analytics behind the dashboards and the customer portal, including free trials, subscriptions, payments, and Saudi e-invoicing.
+### [Rakhys](https://rakhys.com/en): price comparison for Saudi shoppers
 
-**[Wasl](https://wasl-ai.com/)** · my own product · 2026
+At Nexumind since Dec 2024. Rakhys compares electronics and appliance prices across about 50 Saudi stores, updated daily.
 
-Wasl helps Yemeni travel agencies prepare travelers for Saudi Arabia. Agencies upload passport scans, Wasl reads them with AI, and then enrolls the travelers in Saudi systems, replacing hours of manual data entry. I designed and built it on my own, from the web platform to the AI service and the browser extension.
+- I lead the data platform. It collects store listings, matches the same product across stores, and uses AI to read each product's specifications.
+- I worked on the [mobile app](https://play.google.com/store/apps/details?id=com.nexumind.arkhass), which has 100K+ downloads on Google Play and a 4.5 rating on the Saudi App Store. I built its home screen, which the team can change without a new app release.
+- I write the engineering standards and AI-agent tooling the team works with.
 
-**Before that**
+### [Rakhys Intelligence](https://intelligence.rakhys.com/en): market data for Saudi retailers
 
-Backend and full-stack work at Horizontal and Artech Software Solutions (2022 to 2024), building APIs and e-commerce platforms with Laravel and Flutter. Before that, machine learning research at my university, which led to a published paper.
+A paid product, launched in August 2026. It shows retailers how their prices, product range, and shopper demand compare with competitors. I built most of the analytics behind it and the customer portal, including trials, subscriptions, payments, and Saudi e-invoices.
+
+### [Wasl](https://wasl-ai.com/): my own product
+
+Wasl helps Yemeni travel agencies send travelers to Saudi Arabia. An agency uploads passport scans, Wasl reads them with AI, and a browser extension enters the travelers into Saudi Arabia's Nusuk Masar system. I designed and built all of it myself.
+
+## Before that
+
+- Backend and full-stack developer at Horizontal and Artech Software Solutions, 2022 to 2024.
+- Co-author of a [paper on masked-face recognition](https://doi.org/10.1007/978-3-031-36670-3_3) (Springer, 2023).
+- B.Sc. in Computer Science, 2022.
+
+## Open source
+
+[sakina-quran](https://github.com/mr3od/sakina-quran), a Quran reader app, and merged fixes in projects such as [react-native-zoom-toolkit](https://github.com/Glazzes/react-native-zoom-toolkit/pull/98).
 
 ## Tools I use most
 
-Python · PHP and Laravel · TypeScript · PostgreSQL and MySQL · LLMs and AI evaluation · AWS
-
-## Research
-
-[Masked Face Recognition Using Transfer Learning Approaches](https://doi.org/10.1007/978-3-031-36670-3_3), Springer, ICESP 2023.
-
-## Side projects
-
-- [sakina-quran](https://github.com/mr3od/sakina-quran): a Quran reader for iOS, Android, and web.
-- [laravel-textbee-channel](https://github.com/mr3od/laravel-textbee-channel): a Laravel package for sending SMS.
-
-## Contact
-
-[abdulrahman1ye@gmail.com](mailto:abdulrahman1ye@gmail.com) · [mr3od.dev](https://mr3od.dev) · [LinkedIn](https://linkedin.com/in/abdulrahman-al-fakaih-a71a25184)
+Python · TypeScript · PHP and Laravel · React and React Native · PostgreSQL and MySQL · LLMs · AWS
