@@ -18,19 +18,19 @@ flowchart LR
 
 ### Turn messy store data into a catalog people can trust
 
-The data platform behind [Rakhys](https://rakhys.com/en). It recognizes the same product across about 50 stores, uses AI to read each product's specifications, names it in Arabic and English, and flags suspicious matches for review.
+Every store names and describes the same product differently. The data platform behind [Rakhys](https://rakhys.com/en) recognizes the same product across about 50 stores and uses AI to read its specifications, so shoppers compare like with like, and the team fixes bad matches from a review queue instead of hunting for them.
 
 ### Help shoppers find the best price
 
-The [Rakhys app](https://play.google.com/store/apps/details?id=com.nexumind.arkhass), with 100K+ downloads. I built side-by-side product comparison, the app experience for Rashed, its AI shopping assistant, and promotions the team changes without an app update.
+In the [Rakhys app](https://play.google.com/store/apps/details?id=com.nexumind.arkhass), with 100K+ downloads, shoppers compare products side by side and ask Rashed, the AI shopping assistant, before they buy. The team launches new promotions without waiting for an app release.
 
 ### Help retailers compete
 
-[Rakhys Intelligence](https://intelligence.rakhys.com/en), a paid product for Saudi electronics retailers. I built the analytics that show retailers where their prices, product range, and shopper demand stand against competitors, and the way they try, subscribe, and pay.
+[Rakhys Intelligence](https://intelligence.rakhys.com/en) shows Saudi electronics retailers where their prices, product range, and shopper demand stand against competitors, so they decide with data instead of guessing. Retailers can try it, subscribe, and pay on their own, without a sales call.
 
 ### Take travel agencies from passport to visa · Founder
 
-[Wasl](https://wasl-ai.com/) serves Yemeni Umrah and travel agencies. It reads passport scans with AI, lets staff review and approve each group, enrolls pilgrims in Saudi Arabia's Nusuk system through a browser extension, and delivers their visas. I designed and built all of it.
+[Wasl](https://wasl-ai.com/) lets Yemeni Umrah and travel agencies stop typing passports by hand. It reads the scans with AI, lets staff review and approve each group, enrolls pilgrims in Saudi Arabia's Nusuk system, and delivers their visas, all in one place. I designed and built all of it.
 
 ## Before that
 
