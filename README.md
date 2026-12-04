@@ -1,47 +1,43 @@
 # Abdulrahman Al-Fakaih
 
-**Software engineer. I build AI products that turn messy real-world data into clean information people can use.**
+**Software Engineer.** I build software for retail price comparison and Umrah agency operations.
 
-Based in Sana'a, Yemen. I work at Nexumind, a Saudi company, and I'm the founder of Wasl.
+Based in Sana'a, Yemen. I work at Nexumind and founded Wasl.
 
-[abdulrahman1ye@gmail.com](mailto:abdulrahman1ye@gmail.com) · [mr3od.dev](https://mr3od.dev)
+[Email](mailto:abdulrahman1ye@gmail.com) · [mr3od.dev](https://mr3od.dev)
 
 ```mermaid
 flowchart LR
-    S[Listings from<br/>Saudi stores] --> C[Trusted catalog]
-    C --> A[Shoppers find<br/>the best price]
-    C --> B[Retailers see<br/>the market]
-    P[Passport scans] --> W[Agencies go from<br/>passport to visa]
+    Stores[Retailer listings] --> Catalog[Product matching and specification extraction]
+    Catalog --> App[Rakhys app: product and price comparison]
+    Catalog --> Intelligence[Rakhys Intelligence: retail analytics]
+    Passports[Passport scans] --> Wasl[Wasl: traveler records and group management]
+    Wasl --> Nusuk[Nusuk enrollment]
+    Nusuk --> Visas[Group visa inbox]
 ```
 
 ## What I work on
 
 ### Turn messy store data into a catalog people can trust
 
-Every store names and describes the same product differently. The data platform behind [Rakhys](https://rakhys.com/en) recognizes the same product across about 50 stores and uses AI to read its specifications, so shoppers compare like with like, and the team fixes bad matches from a review queue instead of hunting for them.
+Stores can list the same phone under different names and omit its model number. At [Rakhys](https://rakhys.com/en), I build the pipeline that matches listings across stores and the AI service that extracts identifiers and specifications. Shoppers can compare offers for the same item, and the catalog team can correct bad matches through a review queue.
 
 ### Help shoppers find the best price
 
-In the [Rakhys app](https://play.google.com/store/apps/details?id=com.nexumind.arkhass), with 100K+ downloads, shoppers compare products side by side and ask Rashed, the AI shopping assistant, before they buy. The team launches new promotions without waiting for an app release.
+I built side-by-side comparison in the [Rakhys app](https://play.google.com/store/apps/details?id=com.nexumind.arkhass) and its API, as well as the app experience for Rashed, our AI shopping assistant. Shoppers can check prices and specifications before buying. The team can also update promotions from the CMS between app releases.
 
 ### Help retailers compete
 
-[Rakhys Intelligence](https://intelligence.rakhys.com/en) shows Saudi electronics retailers where their prices, product range, and shopper demand stand against competitors, so they decide with data instead of guessing. Retailers can try it, subscribe, and pay on their own, without a sales call.
+I built price benchmarks, catalog-gap analysis, and shopper-demand dashboards for [Rakhys Intelligence](https://intelligence.rakhys.com/en). Saudi electronics retailers can see how their prices and assortment compare with the market and what shoppers are looking for. I also built the self-serve trial, subscriptions, and billing.
 
-### Take travel agencies from passport to visa · Founder
+### Help travel agencies run better
 
-[Wasl](https://wasl-ai.com/) helps Yemeni Umrah and travel agencies run better. Staff stop typing passports and spend their time checking groups and serving travelers. The work from passport scan to Nusuk enrollment and visa moves faster, and most of it runs on its own. Managers see every office, staff member, and group in one place. I designed and built all of it.
+I founded [Wasl](https://wasl-ai.com/) for Yemeni Umrah and travel agencies and built the web platform, document extraction service, and Chrome extension. Staff review passport data, enroll pilgrims in Saudi Arabia's Nusuk system, and collect a day's visas in one inbox. Managers oversee offices, staff, and groups in one place.
 
 ## How I work
 
-I measure a system before I change it and put the numbers in the pull request, so the team trusts each change and pays only for what it needs. I fix problems where they start and delete the old path, so the next person maintains one way, not two. I work with AI coding agents every day: each gets a clear goal and its own workspace, and a fresh reviewer checks the result. When an agent repeats a mistake, I fix the tool, not just the prompt.
+I test extraction changes against labeled examples before release. I review AI-generated changes independently and turn recurring mistakes into rules the team can reuse.
 
-## Before that
+## Open source
 
-Backend and full-stack developer at Horizontal and Artech Software Solutions (2022 to 2024). Co-author of a [paper on masked-face recognition](https://doi.org/10.1007/978-3-031-36670-3_3) (Springer, 2023). B.Sc. in Computer Science.
-
-On the side: [sakina-quran](https://github.com/mr3od/sakina-quran), a Quran reader app, [laravel-textbee-channel](https://github.com/mr3od/laravel-textbee-channel), and small fixes in [react-native-zoom-toolkit](https://github.com/Glazzes/react-native-zoom-toolkit/pull/98) and [agent-device](https://github.com/callstack/agent-device/pull/14).
-
-## Tools I use most
-
-Python · TypeScript · PHP and Laravel · React and React Native · PostgreSQL and MySQL · LLMs · AWS
+I built [sakina-quran](https://github.com/mr3od/sakina-quran) and [laravel-textbee-channel](https://github.com/mr3od/laravel-textbee-channel). My bug reports to [Filament](https://github.com/filamentphp/filament/issues/20780) and [fakeIndexedDB](https://github.com/dumbmatter/fakeIndexedDB/issues/173) led to fixes by their maintainers.
